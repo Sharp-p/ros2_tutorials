@@ -1,0 +1,13 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/uninstall.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/turtlesim_uninstall.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/turtlesim_node.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/turtle_teleop_key.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/draw_square.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/mimic.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/test.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/edit_cache.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/rebuild_cache.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/list_install_components.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/install.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/install/local.dir
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/CMakeFiles/install/strip.dir

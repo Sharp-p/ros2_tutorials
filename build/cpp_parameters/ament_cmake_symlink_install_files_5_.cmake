@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters/ament_cmake_environment_hooks/path.dsv" "DESTINATION" "share/cpp_parameters/environment")

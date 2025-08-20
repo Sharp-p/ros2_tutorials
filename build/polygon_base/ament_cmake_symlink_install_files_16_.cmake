@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/polygon_base" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base/ament_cmake_export_targets/ament_cmake_export_targets-extras.cmake" "DESTINATION" "share/polygon_base/cmake")

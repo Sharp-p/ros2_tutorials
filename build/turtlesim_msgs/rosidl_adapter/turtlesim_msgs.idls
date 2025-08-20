@@ -1,0 +1,8 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:msg/Color.idl
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:msg/Pose.idl
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:action/RotateAbsolute.idl
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/Kill.idl
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/SetPen.idl
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/Spawn.idl
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/TeleportAbsolute.idl
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/TeleportRelative.idl

@@ -1,0 +1,8 @@
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters/src/cpp_parameters_node.cpp:[m[K In constructor ‘[01m[KMinimalParam::[01;32m[KMinimalParam[m[K()[m[K’:
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters/src/cpp_parameters_node.cpp:18:48:[m[K [01;31m[Kerror: [m[K‘[01m[KParameterDescription[m[K’ is not a member of ‘[01m[Krcl_interfaces::msg[m[K’; did you mean ‘[01m[KParameterDescriptor[m[K’?
+   18 |         auto param_desc = rcl_interfaces::msg::[01;31m[KParameterDescription[m[K{};
+      |                                                [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+      |                                                [32m[KParameterDescriptor[m[K
+gmake[2]: *** [CMakeFiles/minimal_param_node.dir/build.make:76: CMakeFiles/minimal_param_node.dir/src/cpp_parameters_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/minimal_param_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

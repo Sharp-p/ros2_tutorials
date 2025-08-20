@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:16 (rosidl_generate_interfacecs):
+  Unknown CMake command "rosidl_generate_interfacecs".
+
+[0m

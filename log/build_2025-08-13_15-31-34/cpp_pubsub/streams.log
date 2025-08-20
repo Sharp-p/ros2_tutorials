@@ -1,0 +1,41 @@
+[0.012s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub -- -j6 -l6
+[0.036s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.248s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.256s] -- Found rclcpp: 29.5.2 (/opt/ros/kilted/share/rclcpp/cmake)
+[0.283s] -- Found rosidl_generator_c: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_c/cmake)
+[0.293s] -- Found rosidl_generator_cpp: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_cpp/cmake)
+[0.304s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.318s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.382s] -- Found rmw_implementation_cmake: 7.8.2 (/opt/ros/kilted/share/rmw_implementation_cmake/cmake)
+[0.384s] -- Found rmw_fastrtps_cpp: 9.3.2 (/opt/ros/kilted/share/rmw_fastrtps_cpp/cmake)
+[0.425s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.496s] -- Found std_msgs: 5.5.0 (/opt/ros/kilted/share/std_msgs/cmake)
+[0.599s] -- Configuring done (0.6s)
+[0.614s] -- Generating done (0.0s)
+[0.619s] -- Build files have been written to: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub
+[0.653s] [ 25%] [32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber_lambda_function.cpp.o[0m
+[0.662s] [ 75%] Built target talker
+[7.456s] [100%] [32m[1mLinking CXX executable listener[0m
+[7.697s] [100%] Built target listener
+[7.708s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub -- -j6 -l6
+[7.709s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub
+[7.716s] -- Install configuration: ""
+[7.716s] -- Execute custom install script
+[7.716s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib/cpp_pubsub/talker
+[7.725s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib/cpp_pubsub/listener
+[7.733s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub
+[7.742s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub
+[7.750s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh
+[7.759s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv
+[7.767s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh
+[7.775s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv
+[7.784s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash
+[7.792s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh
+[7.800s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh
+[7.808s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv
+[7.816s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.dsv
+[7.825s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub
+[7.833s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake
+[7.841s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake
+[7.849s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.xml
+[7.859s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub

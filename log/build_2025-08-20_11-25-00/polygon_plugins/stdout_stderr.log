@@ -1,0 +1,9 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/polygon_plugins.dir/src/polygon_plugins.cpp.o[0m
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/polygon_plugins/src/polygon_plugins.cpp:[m[K In member function ‘[01m[Kdouble polygon_plugins::Triangle::[01;32m[KgetHeight[m[K()[m[K’:
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/polygon_plugins/src/polygon_plugins.cpp:43:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kside_length[m[K’ was not declared in this scope; did you mean ‘[01m[Kside_length_[m[K’?
+   43 |                 (([01;31m[Kside_length[m[K / 2) * (side_length_ / 2)));
+      |                   [01;31m[K^~~~~~~~~~~[m[K
+      |                   [32m[Kside_length_[m[K
+gmake[2]: *** [CMakeFiles/polygon_plugins.dir/build.make:76: CMakeFiles/polygon_plugins.dir/src/polygon_plugins.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/polygon_plugins.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

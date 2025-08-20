@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/more_interfaces" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

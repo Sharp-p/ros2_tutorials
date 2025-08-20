@@ -1,0 +1,9 @@
+[31mCMake Error at CMakeLists.txt:15 (target_compile_features):
+  target_compile_features specified unknown feature "c_td_99" for target
+  "polygon_base".
+
+[0m
+[31mCMake Error at CMakeLists.txt:73 (ament_explore_libraries):
+  Unknown CMake command "ament_explore_libraries".
+
+[0m

@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+1cad14aa92c118544db7f803922c6efe CMakeFiles/polygon_base_uninstall

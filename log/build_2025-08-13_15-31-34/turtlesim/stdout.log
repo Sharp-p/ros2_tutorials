@@ -1,0 +1,39 @@
+[ 16%] Built target turtle_teleop_key
+[ 50%] Built target mimic
+[ 50%] Built target draw_square
+[100%] Built target turtlesim_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib/turtlesim/turtlesim_node
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib/turtlesim/turtle_teleop_key
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib/turtlesim/draw_square
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib/turtlesim/mimic
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/launch/multisim.launch.py
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/ament_index/resource_index/package_run_dependencies/turtlesim
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/ament_index/resource_index/parent_prefix_path/turtlesim
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/environment/ament_prefix_path.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/environment/ament_prefix_path.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/environment/path.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/environment/path.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/local_setup.bash
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/local_setup.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/local_setup.zsh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/local_setup.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/ament_index/resource_index/packages/turtlesim
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/cmake/turtlesimConfig.cmake
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/cmake/turtlesimConfig-version.cmake
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.xml
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/bouncy.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/galactic.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/crystal.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/rolling.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/ardent.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/humble.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/kilted.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/iron.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/jazzy.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/foxy.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/eloquent.png
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/dashing.png

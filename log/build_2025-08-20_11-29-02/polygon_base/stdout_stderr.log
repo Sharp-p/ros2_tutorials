@@ -1,0 +1,37 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/polygon_base.dir/src/area_node.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/area_node.dir/src/area_node.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable area_node[0m
+[100%] [32m[1mLinking CXX shared library libpolygon_base.so[0m
+[100%] Built target area_node
+[100%] Built target polygon_base
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/include/polygon_base/polygon_base/regular_polygon.hpp
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/include/polygon_base/regular_polygon.hpp
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib/polygon_base/area_node
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/library_path.sh
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/library_path.dsv
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/ament_index/resource_index/package_run_dependencies/polygon_base
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/ament_index/resource_index/parent_prefix_path/polygon_base
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/path.sh
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/path.dsv
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/local_setup.bash
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/local_setup.sh
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/local_setup.zsh
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/local_setup.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/package.dsv
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/ament_index/resource_index/packages/polygon_base
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/polygon_baseConfig.cmake
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/polygon_baseConfig-version.cmake
+-- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/package.xml
+-- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib/libpolygon_base.so
+-- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib/libpolygon_base.so" to ""
+-- Up-to-date: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_base.cmake
+-- Up-to-date: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_base-noconfig.cmake
+-- Up-to-date: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_baseExport.cmake
+-- Up-to-date: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_baseExport-noconfig.cmake

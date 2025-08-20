@@ -1,0 +1,1 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/ament_cmake_core/turtlesim_msgsConfig-version.cmake

@@ -1,0 +1,8 @@
+[0.010s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces -- -j6 -l6
+[0.035s] [31mCMake Error at CMakeLists.txt:12 (rosidl_generate_interfaces):
+[0.035s]   Unknown CMake command "rosidl_generate_interfaces".
+[0.035s] 
+[0.035s] [0m
+[0.035s] -- Configuring incomplete, errors occurred!
+[0.037s] gmake: *** [Makefile:856: cmake_check_build_system] Error 1
+[0.039s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces -- -j6 -l6

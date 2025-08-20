@@ -1,0 +1,12 @@
+[33mCMake Warning at CMakeLists.txt:16 (message):
+  more_interfaces
+
+[0m
+[31mCMake Error at /opt/ros/kilted/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:223 (message):
+  Packages installing interfaces must include
+  '<member_of_group>rosidl_interface_packages</member_of_group>' in their
+  package.xml
+Call Stack (most recent call first):
+  CMakeLists.txt:32 (rosidl_generate_interfaces)
+
+[0m

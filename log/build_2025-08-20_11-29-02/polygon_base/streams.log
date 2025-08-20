@@ -1,0 +1,41 @@
+[0.008s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base -- -j6 -l6
+[0.056s] [ 50%] [32mBuilding CXX object CMakeFiles/polygon_base.dir/src/area_node.cpp.o[0m
+[0.056s] [ 50%] [32mBuilding CXX object CMakeFiles/area_node.dir/src/area_node.cpp.o[0m
+[2.757s] [ 75%] [32m[1mLinking CXX executable area_node[0m
+[2.789s] [100%] [32m[1mLinking CXX shared library libpolygon_base.so[0m
+[2.880s] [100%] Built target area_node
+[2.914s] [100%] Built target polygon_base
+[2.925s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base -- -j6 -l6
+[2.935s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base
+[2.942s] -- Install configuration: ""
+[2.943s] -- Execute custom install script
+[2.943s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/include/polygon_base/polygon_base/regular_polygon.hpp
+[2.943s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/include/polygon_base/regular_polygon.hpp
+[2.944s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib/polygon_base/area_node
+[2.944s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/library_path.sh
+[2.944s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/library_path.dsv
+[2.944s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/ament_index/resource_index/package_run_dependencies/polygon_base
+[2.944s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/ament_index/resource_index/parent_prefix_path/polygon_base
+[2.945s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/ament_prefix_path.sh
+[2.945s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/ament_prefix_path.dsv
+[2.945s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/path.sh
+[2.945s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/environment/path.dsv
+[2.946s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/local_setup.bash
+[2.946s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/local_setup.sh
+[2.946s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/local_setup.zsh
+[2.946s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/local_setup.dsv
+[2.947s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/package.dsv
+[2.955s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/ament_index/resource_index/packages/polygon_base
+[2.956s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.956s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/ament_cmake_export_libraries-extras.cmake
+[2.956s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/ament_cmake_export_targets-extras.cmake
+[2.956s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/polygon_baseConfig.cmake
+[2.956s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/polygon_baseConfig-version.cmake
+[2.957s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/package.xml
+[2.957s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib/libpolygon_base.so
+[2.959s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib/libpolygon_base.so" to ""
+[2.959s] -- Up-to-date: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_base.cmake
+[2.959s] -- Up-to-date: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_base-noconfig.cmake
+[2.959s] -- Up-to-date: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_baseExport.cmake
+[2.959s] -- Up-to-date: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_baseExport-noconfig.cmake
+[2.961s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base

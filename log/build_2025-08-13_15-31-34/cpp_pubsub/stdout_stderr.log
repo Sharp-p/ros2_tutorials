@@ -1,0 +1,37 @@
+-- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 29.5.2 (/opt/ros/kilted/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.8.2 (/opt/ros/kilted/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 9.3.2 (/opt/ros/kilted/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found std_msgs: 5.5.0 (/opt/ros/kilted/share/std_msgs/cmake)
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub
+[ 25%] [32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber_lambda_function.cpp.o[0m
+[ 75%] Built target talker
+[100%] [32m[1mLinking CXX executable listener[0m
+[100%] Built target listener
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib/cpp_pubsub/talker
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib/cpp_pubsub/listener
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/ament_index/resource_index/package_run_dependencies/cpp_pubsub
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/ament_index/resource_index/parent_prefix_path/cpp_pubsub
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/environment/ament_prefix_path.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/environment/path.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/environment/path.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/local_setup.bash
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/local_setup.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/local_setup.zsh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/local_setup.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/ament_index/resource_index/packages/cpp_pubsub
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig.cmake
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/cmake/cpp_pubsubConfig-version.cmake
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.xml

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/tutorial_interfaces" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/tutorial_interfaces/package.xml" "DESTINATION" "share/tutorial_interfaces")

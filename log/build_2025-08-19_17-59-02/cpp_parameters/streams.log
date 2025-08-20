@@ -1,0 +1,48 @@
+[0.010s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters -- -j6 -l6
+[0.035s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.233s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.241s] -- Found rclcpp: 29.5.2 (/opt/ros/kilted/share/rclcpp/cmake)
+[0.269s] -- Found rosidl_generator_c: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_c/cmake)
+[0.278s] -- Found rosidl_generator_cpp: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_cpp/cmake)
+[0.289s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.303s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.367s] -- Found rmw_implementation_cmake: 7.8.2 (/opt/ros/kilted/share/rmw_implementation_cmake/cmake)
+[0.368s] -- Found rmw_fastrtps_cpp: 9.3.2 (/opt/ros/kilted/share/rmw_fastrtps_cpp/cmake)
+[0.407s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.474s] -- Found ament_lint_auto: 0.19.2 (/opt/ros/kilted/share/ament_lint_auto/cmake)
+[0.564s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.564s] -- Configured cppcheck include dirs: 
+[0.564s] -- Configured cppcheck exclude dirs and/or files: 
+[0.564s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.564s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.565s] -- Added test 'lint_cmake' to check CMake code style
+[0.566s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.567s] -- Added test 'uncrustify' to check C / C++ code style
+[0.567s] -- Configured uncrustify additional arguments: 
+[0.567s] -- Added test 'xmllint' to check XML markup files
+[0.568s] -- Configuring done (0.5s)
+[0.579s] -- Generating done (0.0s)
+[0.583s] -- Build files have been written to: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters
+[0.625s] [100%] Built target minimal_param_node
+[0.637s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters -- -j6 -l6
+[0.647s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters
+[0.655s] -- Install configuration: ""
+[0.655s] -- Execute custom install script
+[0.655s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/lib/cpp_parameters/minimal_param_node
+[0.655s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/launch/cpp_parameters_launch.py
+[0.665s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/ament_index/resource_index/package_run_dependencies/cpp_parameters
+[0.665s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/ament_index/resource_index/parent_prefix_path/cpp_parameters
+[0.665s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/environment/ament_prefix_path.sh
+[0.665s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/environment/ament_prefix_path.dsv
+[0.665s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/environment/path.sh
+[0.666s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/environment/path.dsv
+[0.666s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/local_setup.bash
+[0.666s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/local_setup.sh
+[0.666s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/local_setup.zsh
+[0.667s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/local_setup.dsv
+[0.667s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/package.dsv
+[0.676s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/ament_index/resource_index/packages/cpp_parameters
+[0.676s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/cmake/cpp_parametersConfig.cmake
+[0.676s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/cmake/cpp_parametersConfig-version.cmake
+[0.676s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/package.xml
+[0.678s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters

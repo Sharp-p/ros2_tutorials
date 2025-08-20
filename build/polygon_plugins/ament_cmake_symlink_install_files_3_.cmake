@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/polygon_plugins" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_plugins/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/polygon_plugins" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

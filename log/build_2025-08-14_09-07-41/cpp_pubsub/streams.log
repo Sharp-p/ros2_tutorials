@@ -1,0 +1,55 @@
+[0.011s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub': AMENT_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub -- -j6 -l6
+[0.071s] [ 50%] [32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber_lambda_function.cpp.o[0m
+[0.071s] [ 50%] [32mBuilding CXX object CMakeFiles/talker.dir/src/publisher_lambda_function.cpp.o[0m
+[2.199s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:36:52:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.199s]    36 |   rclcpp::Subscription<tutorial_interfaces::msg:Num[01;31m[K>[m[K::SharedPtr subscription_;
+[2.199s]       |                                                    [01;31m[K^[m[K
+[2.199s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:36:52:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[2.199s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:36:52:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[2.199s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:36:52:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[2.199s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:36:55:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[2.199s]    36 |   rclcpp::Subscription<tutorial_interfaces::msg:Num>::[01;31m[KSharedPtr[m[K subscription_;
+[2.199s]       |                                                       [01;31m[K^~~~~~~~~[m[K
+[2.199s]       |                                                                [32m[K;[m[K
+[2.201s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:36:65:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription_[m[K’ does not name a type; did you mean ‘[01m[Krmw_subscription_t[m[K’?
+[2.201s]    36 |   rclcpp::Subscription<tutorial_interfaces::msg:Num>::SharedPtr [01;31m[Ksubscription_[m[K;
+[2.201s]       |                                                                 [01;31m[K^~~~~~~~~~~~~[m[K
+[2.201s]       |                                                                 [32m[Krmw_subscription_t[m[K
+[2.207s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:[m[K In constructor ‘[01m[KMinimalPublisher::[01;32m[KMinimalPublisher[m[K()[m[K’:
+[2.208s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:34:65:[m[K [01;31m[Kerror: [m[Kfound ‘[01m[K:[m[K’ in nested-name-specifier, expected ‘[01m[K::[m[K’
+[2.208s]    34 |     publisher_ = this->create_publisher<tutorial_interfaces::msd[01;31m[K:[m[KNum>("topic", 10);
+[2.208s]       |                                                                 [01;31m[K^[m[K
+[2.208s]       |                                                                 [32m[K::[m[K
+[2.208s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:34:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsd[m[K’ is not a member of ‘[01m[Ktutorial_interfaces[m[K’; did you mean ‘[01m[Kmsg[m[K’?
+[2.208s]    34 |     publisher_ = this->create_publisher<tutorial_interfaces::[01;31m[Kmsd[m[K:Num>("topic", 10);
+[2.208s]       |                                                              [01;31m[K^~~[m[K
+[2.208s]       |                                                              [32m[Kmsg[m[K
+[2.208s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:34:24:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[2.208s]    34 |     publisher_ = this->[01;31m[Kcreate_publisher<tutorial_interfaces::msd:Num>[m[K("topic", 10);
+[2.208s]       |                        [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.208s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:34:70:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KMinimalPublisher::create_publisher<<expression error> >(const char [6], int)[m[K’
+[2.208s]    34 |     publisher_ = [01;31m[Kthis->create_publisher<tutorial_interfaces::msd:Num>("topic", 10)[m[K;
+[2.209s]       |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[2.209s] In file included from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[2.209s]                  from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[2.209s]                  from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+[2.209s]                  from [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:19[m[K:
+[2.209s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:198:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::[01;32m[Kcreate_publisher[m[K(const std::string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[2.209s]   198 |   [01;36m[Kcreate_publisher[m[K(
+[2.209s]       |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[2.209s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:198:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.209s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:34:70:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.209s]    34 |     publisher_ = [01;31m[Kthis->create_publisher<tutorial_interfaces::msd:Num>("topic", 10)[m[K;
+[2.209s]       |                  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[2.210s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:[m[K In constructor ‘[01m[KMinimalSubscriber::[01;32m[KMinimalSubscriber[m[K()[m[K’:
+[2.210s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:30:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_subscription_t[m[K’?
+[2.210s]    30 |     [01;31m[Ksubscription_[m[K =
+[2.210s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[2.210s]       |     [32m[Krmw_subscription_t[m[K
+[2.976s] gmake[2]: *** [CMakeFiles/talker.dir/build.make:76: CMakeFiles/talker.dir/src/publisher_lambda_function.cpp.o] Error 1
+[2.976s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/talker.dir/all] Error 2
+[2.977s] gmake[1]: *** Waiting for unfinished jobs....
+[4.019s] gmake[2]: *** [CMakeFiles/listener.dir/build.make:76: CMakeFiles/listener.dir/src/subscriber_lambda_function.cpp.o] Error 1
+[4.019s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/listener.dir/all] Error 2
+[4.019s] gmake: *** [Makefile:146: all] Error 2
+[4.021s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub' returned '2': AMENT_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub -- -j6 -l6

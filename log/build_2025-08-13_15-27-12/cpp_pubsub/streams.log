@@ -1,0 +1,28 @@
+[0.011s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub -- -j6 -l6
+[0.036s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.252s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.259s] -- Found rclcpp: 29.5.2 (/opt/ros/kilted/share/rclcpp/cmake)
+[0.287s] -- Found rosidl_generator_c: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_c/cmake)
+[0.296s] -- Found rosidl_generator_cpp: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_cpp/cmake)
+[0.308s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.322s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.386s] -- Found rmw_implementation_cmake: 7.8.2 (/opt/ros/kilted/share/rmw_implementation_cmake/cmake)
+[0.387s] -- Found rmw_fastrtps_cpp: 9.3.2 (/opt/ros/kilted/share/rmw_fastrtps_cpp/cmake)
+[0.429s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.498s] -- Found std_msgs: 5.5.0 (/opt/ros/kilted/share/std_msgs/cmake)
+[0.600s] -- Configuring done (0.6s)
+[0.613s] -- Generating done (0.0s)
+[0.618s] -- Build files have been written to: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub
+[0.650s] [ 50%] [32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber_lambda_function.cpp.o[0m
+[0.650s] [ 50%] [32mBuilding CXX object CMakeFiles/talker.dir/src/publisher_lambda_function.cpp.o[0m
+[0.696s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:17:10:[m[K [01;31m[Kfatal error: [m[Krclcpp/rclcpp.hpp: No such file or directory
+[0.696s]    17 | #include [01;31m[K"rclcpp/rclcpp.hpp"[m[K
+[0.696s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[0.696s] compilation terminated.
+[0.697s] gmake[2]: *** [CMakeFiles/listener.dir/build.make:76: CMakeFiles/listener.dir/src/subscriber_lambda_function.cpp.o] Error 1
+[0.697s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/listener.dir/all] Error 2
+[0.697s] gmake[1]: *** Waiting for unfinished jobs....
+[5.139s] [ 75%] [32m[1mLinking CXX executable talker[0m
+[5.501s] [ 75%] Built target talker
+[5.505s] gmake: *** [Makefile:146: all] Error 2
+[5.519s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub -- -j6 -l6

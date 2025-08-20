@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli/server" "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli/client" "TARGETS" "server" "client" "DESTINATION" "lib/cpp_srvcli")

@@ -1,0 +1,1 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_typesupport_introspection_cpp/turtlesim_msgs/srv/detail/spawn__rosidl_typesupport_introspection_cpp.hpp

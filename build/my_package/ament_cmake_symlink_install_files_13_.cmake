@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/my_package" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/my_package/package.xml" "DESTINATION" "share/my_package")

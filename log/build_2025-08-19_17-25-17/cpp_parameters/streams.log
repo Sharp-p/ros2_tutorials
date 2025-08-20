@@ -1,0 +1,11 @@
+[0.010s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters -- -j6 -l6
+[0.068s] [ 50%] [32mBuilding CXX object CMakeFiles/minimal_param_node.dir/src/cpp_parameters_node.cpp.o[0m
+[2.186s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters/src/cpp_parameters_node.cpp:[m[K In constructor ‘[01m[KMinimalParam::[01;32m[KMinimalParam[m[K()[m[K’:
+[2.187s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters/src/cpp_parameters_node.cpp:19:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct rcl_interfaces::msg::ParameterDescriptor_<std::allocator<void> >[m[K’ has no member named ‘[01m[Kdescrption[m[K’; did you mean ‘[01m[Kdescription[m[K’?
+[2.187s]    19 |         param_desc.[01;31m[Kdescrption[m[K = "This parameter is mine!";
+[2.187s]       |                    [01;31m[K^~~~~~~~~~[m[K
+[2.187s]       |                    [32m[Kdescription[m[K
+[2.907s] gmake[2]: *** [CMakeFiles/minimal_param_node.dir/build.make:76: CMakeFiles/minimal_param_node.dir/src/cpp_parameters_node.cpp.o] Error 1
+[2.908s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/minimal_param_node.dir/all] Error 2
+[2.908s] gmake: *** [Makefile:146: all] Error 2
+[2.910s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters -- -j6 -l6

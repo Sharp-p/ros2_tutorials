@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/ros_tutorials/turtlesim" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/turtlesim" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")

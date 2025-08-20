@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/tutorial_interfaces" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/tutorial_interfaces/ament_cmake_environment_hooks/pythonpath.dsv" "DESTINATION" "share/tutorial_interfaces/environment")

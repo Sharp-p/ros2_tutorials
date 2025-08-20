@@ -1,0 +1,1 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces/rosidl_typesupport_fastrtps_cpp/more_interfaces/msg/detail/address_book__rosidl_typesupport_fastrtps_cpp.hpp

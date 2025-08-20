@@ -1,0 +1,12 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/bouncy.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/galactic.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/crystal.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/rolling.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/ardent.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/humble.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/kilted.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/iron.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/jazzy.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/foxy.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/eloquent.png
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/images/dashing.png

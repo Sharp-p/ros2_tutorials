@@ -1,0 +1,1 @@
+Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs -- -j6 -l6

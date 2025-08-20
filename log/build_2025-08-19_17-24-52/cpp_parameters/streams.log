@@ -1,0 +1,48 @@
+[0.009s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters
+[0.157s] -- The C compiler identification is GNU 13.3.0
+[0.220s] -- The CXX compiler identification is GNU 13.3.0
+[0.239s] -- Detecting C compiler ABI info
+[0.338s] -- Detecting C compiler ABI info - done
+[0.350s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.351s] -- Detecting C compile features
+[0.352s] -- Detecting C compile features - done
+[0.362s] -- Detecting CXX compiler ABI info
+[0.503s] -- Detecting CXX compiler ABI info - done
+[0.514s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.515s] -- Detecting CXX compile features
+[0.515s] -- Detecting CXX compile features - done
+[0.528s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.679s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.749s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.794s] -- Found rclcpp: 29.5.2 (/opt/ros/kilted/share/rclcpp/cmake)
+[0.838s] -- Found rosidl_generator_c: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_c/cmake)
+[0.854s] -- Found rosidl_generator_cpp: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_cpp/cmake)
+[0.873s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.893s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.979s] -- Found rmw_implementation_cmake: 7.8.2 (/opt/ros/kilted/share/rmw_implementation_cmake/cmake)
+[0.982s] -- Found rmw_fastrtps_cpp: 9.3.2 (/opt/ros/kilted/share/rmw_fastrtps_cpp/cmake)
+[1.073s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.084s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.167s] -- Found ament_lint_auto: 0.19.2 (/opt/ros/kilted/share/ament_lint_auto/cmake)
+[1.273s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.273s] -- Configured cppcheck include dirs: 
+[1.273s] -- Configured cppcheck exclude dirs and/or files: 
+[1.274s] -- Added test 'lint_cmake' to check CMake code style
+[1.275s] -- Added test 'uncrustify' to check C / C++ code style
+[1.275s] -- Configured uncrustify additional arguments: 
+[1.276s] -- Added test 'xmllint' to check XML markup files
+[1.284s] -- Configuring done (1.3s)
+[1.296s] -- Generating done (0.0s)
+[1.300s] -- Build files have been written to: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters
+[1.308s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters
+[1.310s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters -- -j6 -l6
+[1.358s] [ 50%] [32mBuilding CXX object CMakeFiles/minimal_param_node.dir/src/cpp_parameters_node.cpp.o[0m
+[3.353s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters/src/cpp_parameters_node.cpp:[m[K In constructor ‘[01m[KMinimalParam::[01;32m[KMinimalParam[m[K()[m[K’:
+[3.353s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_parameters/src/cpp_parameters_node.cpp:18:48:[m[K [01;31m[Kerror: [m[K‘[01m[KParameterDescription[m[K’ is not a member of ‘[01m[Krcl_interfaces::msg[m[K’; did you mean ‘[01m[KParameterDescriptor[m[K’?
+[3.353s]    18 |         auto param_desc = rcl_interfaces::msg::[01;31m[KParameterDescription[m[K{};
+[3.353s]       |                                                [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[3.353s]       |                                                [32m[KParameterDescriptor[m[K
+[4.030s] gmake[2]: *** [CMakeFiles/minimal_param_node.dir/build.make:76: CMakeFiles/minimal_param_node.dir/src/cpp_parameters_node.cpp.o] Error 1
+[4.030s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/minimal_param_node.dir/all] Error 2
+[4.030s] gmake: *** [Makefile:146: all] Error 2
+[4.032s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_parameters -- -j6 -l6

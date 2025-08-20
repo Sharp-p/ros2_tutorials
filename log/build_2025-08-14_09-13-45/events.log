@@ -1,0 +1,85 @@
+[0.000000] (-) TimerEvent: {}
+[0.000299] (-) JobUnselected: {'identifier': 'cpp_srvcli'}
+[0.000749] (-) JobUnselected: {'identifier': 'my_package'}
+[0.000934] (-) JobUnselected: {'identifier': 'turtlesim'}
+[0.000952] (-) JobUnselected: {'identifier': 'turtlesim_msgs'}
+[0.000967] (-) JobUnselected: {'identifier': 'tutorial_interfaces'}
+[0.000983] (cpp_pubsub) JobQueued: {'identifier': 'cpp_pubsub', 'dependencies': OrderedDict({'tutorial_interfaces': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces'})}
+[0.001005] (cpp_pubsub) JobStarted: {'identifier': 'cpp_pubsub'}
+[0.009501] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'cmake'}
+[0.010066] (cpp_pubsub) JobProgress: {'identifier': 'cpp_pubsub', 'progress': 'build'}
+[0.010761] (cpp_pubsub) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub', '--', '-j6', '-l6'], 'cwd': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub', 'env': OrderedDict({'PROFILEHOME': '', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'KDE_FULL_SESSION': 'true', 'LANGUAGE': '', 'USER': 'sharpeii', 'PAM_KWALLET5_LOGIN': '/run/user/1000/kwallet5.socket', 'LC_TIME': 'it_IT.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/kilted/opt/sdformat_vendor/share/gz', 'XDG_SEAT': 'seat0', 'SSH_AGENT_PID': '1552', 'XDG_SESSION_TYPE': 'x11', 'XCURSOR_SIZE': '24', 'KONSOLE_VERSION': '230805', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces/lib:/opt/ros/kilted/opt/zenoh_cpp_vendor/lib:/opt/ros/kilted/opt/sdformat_vendor/lib:/opt/ros/kilted/opt/gz_math_vendor/lib:/opt/ros/kilted/opt/gz_utils_vendor/lib:/opt/ros/kilted/opt/rviz_ogre_vendor/lib:/opt/ros/kilted/lib/x86_64-linux-gnu:/opt/ros/kilted/opt/gz_tools_vendor/lib:/opt/ros/kilted/opt/gz_cmake_vendor/lib:/opt/ros/kilted/lib', 'HOME': '/home/sharpeii', 'KDE_APPLICATIONS_AS_SCOPE': '1', 'OLDPWD': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src', 'DESKTOP_SESSION': 'plasma', 'ROS_PYTHON_VERSION': '3', 'SHELL_SESSION_ID': 'aaf9f3c55afb4b5195aa5c96c4ab5f76', 'GTK_RC_FILES': '/etc/gtk/gtkrc:/home/sharpeii/.gtkrc:/home/sharpeii/.config/gtkrc', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'SDL_IM_MODULE': 'fcitx', 'KDE_SESSION_VERSION': '5', 'LC_MONETARY': 'it_IT.UTF-8', 'KONSOLE_DBUS_SESSION': '/Sessions/1', 'MANAGERPID': '1439', 'SYSTEMD_EXEC_PID': '1691', 'SSH_ASKPASS': '/usr/bin/ksshaskpass', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'KONSOLE_DBUS_WINDOW': '/Windows/1', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'ROS_DISTRO': 'kilted', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'sharpeii', 'WINDOWID': '69206029', 'QT_AUTO_SCREEN_SCALE_FACTOR': '0', 'JOURNAL_STREAM': '9:14116', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/background.slice/plasma-kglobalaccel.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'COLORFGBG': '15;0', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '3', 'GTK2_RC_FILES': '/etc/gtk-2.0/gtkrc:/home/sharpeii/.gtkrc-2.0:/home/sharpeii/.config/gtkrc-2.0', 'PATH': '/opt/ros/kilted/opt/gz_tools_vendor/bin:/opt/ros/kilted/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/sharpeii/.local/share/JetBrains/Toolbox/scripts', 'INVOCATION_ID': 'b8672c25f40b428eb3840eda8b756a63', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session1', 'LC_ADDRESS': 'it_IT.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'XCURSOR_THEME': 'breeze_cursors', 'DISPLAY': ':0', 'LANG': 'en_GB.UTF-8', 'XDG_CURRENT_DESKTOP': 'KDE', 'LC_TELEPHONE': 'it_IT.UTF-8', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'KDE', 'XAUTHORITY': '/tmp/xauth_iUJaxB', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/tmp/ssh-4fDptYgu4Yk5/agent.1480', 'AMENT_PREFIX_PATH': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces:/opt/ros/kilted', 'SHELL': '/bin/bash', 'LC_NAME': 'it_IT.UTF-8', 'QT_ACCESSIBILITY': '1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'KONSOLE_DBUS_SERVICE': ':1.105', 'LC_MEASUREMENT': 'it_IT.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'it_IT.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'fcitx', 'XDG_VTNR': '2', 'PWD': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/home/sharpeii/.config/kdedefaults:/etc/xdg/xdg-plasma:/etc/xdg:/usr/share/kubuntu-default-settings/kf5-settings', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/plasma:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces/lib/python3.12/site-packages:/opt/ros/kilted/lib/python3.12/site-packages', 'LC_NUMERIC': 'it_IT.UTF-8', 'LC_PAPER': 'it_IT.UTF-8', 'KDE_SESSION_UID': '1000', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/tutorial_interfaces:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted'}), 'shell': False}
+[0.073271] (cpp_pubsub) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/listener.dir/src/subscriber_lambda_function.cpp.o\x1b[0m\n'}
+[0.073452] (cpp_pubsub) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/talker.dir/src/publisher_lambda_function.cpp.o\x1b[0m\n'}
+[0.100002] (-) TimerEvent: {}
+[0.200246] (-) TimerEvent: {}
+[0.300505] (-) TimerEvent: {}
+[0.400752] (-) TimerEvent: {}
+[0.500976] (-) TimerEvent: {}
+[0.601224] (-) TimerEvent: {}
+[0.701471] (-) TimerEvent: {}
+[0.801723] (-) TimerEvent: {}
+[0.901930] (-) TimerEvent: {}
+[1.002180] (-) TimerEvent: {}
+[1.102437] (-) TimerEvent: {}
+[1.202687] (-) TimerEvent: {}
+[1.302929] (-) TimerEvent: {}
+[1.403178] (-) TimerEvent: {}
+[1.503426] (-) TimerEvent: {}
+[1.603674] (-) TimerEvent: {}
+[1.703927] (-) TimerEvent: {}
+[1.804185] (-) TimerEvent: {}
+[1.904433] (-) TimerEvent: {}
+[2.004679] (-) TimerEvent: {}
+[2.104929] (-) TimerEvent: {}
+[2.168035] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:38:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[2.168227] (cpp_pubsub) StderrLine: {'line': b'   38 |   rclcpp::Subscription<tutorial_interfaces::msg:Num\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr subscription_;\n'}
+[2.168310] (cpp_pubsub) StderrLine: {'line': b'      |                                                    \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.168381] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:38:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 3 is invalid\n'}
+[2.168451] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:38:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 4 is invalid\n'}
+[2.168517] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:38:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 5 is invalid\n'}
+[2.168583] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:38:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[2.168650] (cpp_pubsub) StderrLine: {'line': b'   38 |   rclcpp::Subscription<tutorial_interfaces::msg:Num>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K subscription_;\n'}
+[2.168716] (cpp_pubsub) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.168782] (cpp_pubsub) StderrLine: {'line': b'      |                                                                \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[2.170432] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:38:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksubscription_\x1b[m\x1b[K\xe2\x80\x99 does not name a type; did you mean \xe2\x80\x98\x1b[01m\x1b[Krmw_subscription_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[2.170556] (cpp_pubsub) StderrLine: {'line': b'   38 |   rclcpp::Subscription<tutorial_interfaces::msg:Num>::SharedPtr \x1b[01;31m\x1b[Ksubscription_\x1b[m\x1b[K;\n'}
+[2.170633] (cpp_pubsub) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.170703] (cpp_pubsub) StderrLine: {'line': b'      |                                                                 \x1b[32m\x1b[Krmw_subscription_t\x1b[m\x1b[K\n'}
+[2.179302] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KMinimalSubscriber::\x1b[01;32m\x1b[KMinimalSubscriber\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.179460] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/subscriber_lambda_function.cpp:32:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksubscription_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krmw_subscription_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[2.179540] (cpp_pubsub) StderrLine: {'line': b'   32 |     \x1b[01;31m\x1b[Ksubscription_\x1b[m\x1b[K =\n'}
+[2.179613] (cpp_pubsub) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.179692] (cpp_pubsub) StderrLine: {'line': b'      |     \x1b[32m\x1b[Krmw_subscription_t\x1b[m\x1b[K\n'}
+[2.205019] (-) TimerEvent: {}
+[2.205706] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KMinimalPublisher::\x1b[01;32m\x1b[KMinimalPublisher\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.205862] (cpp_pubsub) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub/src/publisher_lambda_function.cpp:34:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kfound \xe2\x80\x98\x1b[01m\x1b[K:\x1b[m\x1b[K\xe2\x80\x99 in nested-name-specifier, expected \xe2\x80\x98\x1b[01m\x1b[K::\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.205949] (cpp_pubsub) StderrLine: {'line': b'   34 |     publisher_ = this->create_publisher<tutorial_interfaces::msg\x1b[01;31m\x1b[K:\x1b[m\x1b[KNum>("topic", 10);\n'}
+[2.206021] (cpp_pubsub) StderrLine: {'line': b'      |                                                                 \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.206090] (cpp_pubsub) StderrLine: {'line': b'      |                                                                 \x1b[32m\x1b[K::\x1b[m\x1b[K\n'}
+[2.305108] (-) TimerEvent: {}
+[2.405355] (-) TimerEvent: {}
+[2.505602] (-) TimerEvent: {}
+[2.605855] (-) TimerEvent: {}
+[2.706073] (-) TimerEvent: {}
+[2.806324] (-) TimerEvent: {}
+[2.906573] (-) TimerEvent: {}
+[3.006819] (-) TimerEvent: {}
+[3.107083] (-) TimerEvent: {}
+[3.183666] (cpp_pubsub) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/talker.dir/build.make:76: CMakeFiles/talker.dir/src/publisher_lambda_function.cpp.o] Error 1\n'}
+[3.183872] (cpp_pubsub) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/talker.dir/all] Error 2\n'}
+[3.183960] (cpp_pubsub) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[3.207171] (-) TimerEvent: {}
+[3.307418] (-) TimerEvent: {}
+[3.407667] (-) TimerEvent: {}
+[3.507911] (-) TimerEvent: {}
+[3.608149] (-) TimerEvent: {}
+[3.708393] (-) TimerEvent: {}
+[3.808606] (-) TimerEvent: {}
+[3.908869] (-) TimerEvent: {}
+[3.978004] (cpp_pubsub) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/listener.dir/build.make:76: CMakeFiles/listener.dir/src/subscriber_lambda_function.cpp.o] Error 1\n'}
+[3.978275] (cpp_pubsub) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/listener.dir/all] Error 2\n'}
+[3.978500] (cpp_pubsub) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[3.980537] (cpp_pubsub) CommandEnded: {'returncode': 2}
+[3.989788] (cpp_pubsub) JobEnded: {'identifier': 'cpp_pubsub', 'rc': 2}
+[4.000428] (-) EventReactorShutdown: {}

@@ -1,0 +1,5 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib/libpolygon_base.so
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_base.cmake
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_base-noconfig.cmake
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_baseExport.cmake
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake/export_polygon_baseExport-noconfig.cmake

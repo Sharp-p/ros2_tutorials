@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/minimal_param_node.dir/src/cpp_parameters_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable minimal_param_node[0m
+[100%] Built target minimal_param_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/lib/cpp_parameters/minimal_param_node
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/ament_index/resource_index/package_run_dependencies/cpp_parameters
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/ament_index/resource_index/parent_prefix_path/cpp_parameters
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/environment/ament_prefix_path.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/environment/ament_prefix_path.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/environment/path.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/environment/path.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/local_setup.bash
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/local_setup.sh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/local_setup.zsh
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/local_setup.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/package.dsv
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/ament_index/resource_index/packages/cpp_parameters
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/cmake/cpp_parametersConfig.cmake
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/cmake/cpp_parametersConfig-version.cmake
+-- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_parameters/share/cpp_parameters/package.xml

@@ -1,0 +1,26 @@
+[0.007s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_plugins': AMENT_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/polygon_plugins -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_plugins
+[0.058s] -- The C compiler identification is GNU 13.3.0
+[0.135s] -- The CXX compiler identification is GNU 13.3.0
+[0.154s] -- Detecting C compiler ABI info
+[0.271s] -- Detecting C compiler ABI info - done
+[0.281s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.281s] -- Detecting C compile features
+[0.282s] -- Detecting C compile features - done
+[0.292s] -- Detecting CXX compiler ABI info
+[0.389s] -- Detecting CXX compiler ABI info - done
+[0.399s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.399s] -- Detecting CXX compile features
+[0.399s] -- Detecting CXX compile features - done
+[0.402s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.539s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.609s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.646s] -- Found ament_cmake_ros: 0.14.3 (/opt/ros/kilted/share/ament_cmake_ros/cmake)
+[0.663s] -- Found polygon_base: 0.0.0 (/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/share/polygon_base/cmake)
+[0.667s] -- Found pluginlib: 5.6.0 (/opt/ros/kilted/share/pluginlib/cmake)
+[0.700s] -- Found TinyXML2 via Config file: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[0.701s] [31mCMake Error at CMakeLists.txt:14 (plugin_export_plugin_description_file):
+[0.701s]   Unknown CMake command "plugin_export_plugin_description_file".
+[0.701s] 
+[0.701s] [0m
+[0.701s] -- Configuring incomplete, errors occurred!
+[0.706s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_plugins' returned '1': AMENT_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_base/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/polygon_plugins -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/polygon_plugins

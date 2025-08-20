@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/tutorial_interfaces" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/tutorial_interfaces/rosidl_generator_type_description/tutorial_interfaces/srv/AddThreeInts.json" "DESTINATION" "share/tutorial_interfaces/srv")

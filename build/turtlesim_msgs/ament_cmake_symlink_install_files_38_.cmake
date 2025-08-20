@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/ros_tutorials/turtlesim_msgs" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/ament_cmake_environment_hooks/local_setup.dsv" "DESTINATION" "share/turtlesim_msgs")

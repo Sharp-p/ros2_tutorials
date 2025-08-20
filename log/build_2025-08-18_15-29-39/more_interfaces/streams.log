@@ -1,0 +1,203 @@
+[0.009s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces
+[0.022s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.217s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.224s] -- Found rosidl_default_generators: 1.7.1 (/opt/ros/kilted/share/rosidl_default_generators/cmake)
+[0.227s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.263s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.292s] -- Found rosidl_adapter: 4.9.5 (/opt/ros/kilted/share/rosidl_adapter/cmake)
+[0.294s] -- Found rclcpp: 29.5.2 (/opt/ros/kilted/share/rclcpp/cmake)
+[0.360s] -- Found rmw_implementation_cmake: 7.8.2 (/opt/ros/kilted/share/rmw_implementation_cmake/cmake)
+[0.361s] -- Found rmw_fastrtps_cpp: 9.3.2 (/opt/ros/kilted/share/rmw_fastrtps_cpp/cmake)
+[0.401s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.469s] [33mCMake Warning at CMakeLists.txt:16 (message):
+[0.469s]   more_interfaces
+[0.469s] 
+[0.469s] [0m
+[1.019s] -- Found ament_cmake_ros_core: 0.14.3 (/opt/ros/kilted/share/ament_cmake_ros_core/cmake)
+[1.421s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.963s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.385s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.422s] -- Found ament_lint_auto: 0.19.2 (/opt/ros/kilted/share/ament_lint_auto/cmake)
+[2.463s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.464s] -- Configured cppcheck include dirs: 
+[2.464s] -- Configured cppcheck exclude dirs and/or files: 
+[2.465s] -- Added test 'lint_cmake' to check CMake code style
+[2.467s] -- Added test 'uncrustify' to check C / C++ code style
+[2.467s] -- Configured uncrustify additional arguments: 
+[2.468s] -- Added test 'xmllint' to check XML markup files
+[2.474s] -- Configuring done (2.5s)
+[2.516s] -- Generating done (0.0s)
+[2.528s] -- Build files have been written to: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces
+[2.536s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces
+[2.537s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces -- -j6 -l6
+[2.586s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[2.594s] [  2%] Built target ament_cmake_python_symlink_more_interfaces
+[2.783s] [  2%] Built target more_interfaces__rosidl_generator_type_description
+[2.795s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.806s] [  8%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.824s] running egg_info
+[2.825s] creating more_interfaces.egg-info
+[2.848s] writing more_interfaces.egg-info/PKG-INFO
+[2.848s] writing dependency_links to more_interfaces.egg-info/dependency_links.txt
+[2.848s] writing top-level names to more_interfaces.egg-info/top_level.txt
+[2.848s] writing manifest file 'more_interfaces.egg-info/SOURCES.txt'
+[2.921s] reading manifest file 'more_interfaces.egg-info/SOURCES.txt'
+[2.921s] writing manifest file 'more_interfaces.egg-info/SOURCES.txt'
+[2.949s] [  8%] Built target ament_cmake_python_build_more_interfaces_egg
+[3.042s] [  8%] Built target more_interfaces__cpp
+[3.066s] [ 16%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_c.dir/rosidl_generator_c/more_interfaces/msg/detail/address_book__description.c.o[0m
+[3.066s] [ 16%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_c.dir/rosidl_generator_c/more_interfaces/msg/detail/address_book__functions.c.o[0m
+[3.067s] [ 16%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_c.dir/rosidl_generator_c/more_interfaces/msg/detail/address_book__type_support.c.o[0m
+[3.131s] [ 19%] [32m[1mLinking C shared library libmore_interfaces__rosidl_generator_c.so[0m
+[3.165s] [ 19%] Built target more_interfaces__rosidl_generator_c
+[3.175s] [ 25%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.176s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.176s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.176s] [ 30%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.182s] [ 33%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.184s] [ 36%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.427s] [ 38%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/more_interfaces/msg/address_book__type_support.cpp.o[0m
+[3.459s] [ 44%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/more_interfaces/msg/detail/address_book__type_support_c.cpp.o[0m
+[3.459s] [ 44%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/more_interfaces/msg/detail/address_book__type_support.c.o[0m
+[3.479s] [ 47%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/more_interfaces/msg/detail/dds_fastrtps/address_book__type_support.cpp.o[0m
+[3.485s] [ 50%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_c.so[0m
+[3.498s] [ 52%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/more_interfaces/msg/address_book__type_support.cpp.o[0m
+[3.509s] [ 55%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/more_interfaces/msg/detail/address_book__type_support.cpp.o[0m
+[3.522s] [ 58%] [32m[1mLinking C shared library libmore_interfaces__rosidl_typesupport_introspection_c.so[0m
+[3.552s] [ 58%] Built target more_interfaces__rosidl_typesupport_introspection_c
+[3.556s] [ 58%] Built target more_interfaces__rosidl_typesupport_c
+[3.802s] [ 61%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_cpp.so[0m
+[3.813s] [ 63%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[3.847s] [ 63%] Built target more_interfaces__rosidl_typesupport_cpp
+[3.869s] [ 66%] [32mBuilding CXX object CMakeFiles/publish_address_book.dir/src/publish_address_book.cpp.o[0m
+[3.878s] [ 66%] Built target more_interfaces__rosidl_typesupport_introspection_cpp
+[3.951s] [ 69%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.955s] [ 72%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[4.033s] [ 72%] Built target more_interfaces__rosidl_typesupport_fastrtps_c
+[4.033s] [ 72%] Built target more_interfaces__rosidl_typesupport_fastrtps_cpp
+[4.052s] [ 72%] Built target more_interfaces
+[4.072s] [ 75%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.356s] [ 75%] Built target more_interfaces__py
+[4.376s] [ 77%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_py.dir/rosidl_generator_py/more_interfaces/msg/_address_book_s.c.o[0m
+[4.532s] [ 80%] [32m[1mLinking C shared library libmore_interfaces__rosidl_generator_py.so[0m
+[4.572s] [ 80%] Built target more_interfaces__rosidl_generator_py
+[4.592s] [ 88%] [32mBuilding C object CMakeFiles/more_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[4.592s] [ 88%] [32mBuilding C object CMakeFiles/more_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[4.592s] [ 88%] [32mBuilding C object CMakeFiles/more_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.690s] [ 91%] [32m[1mLinking C shared module rosidl_generator_py/more_interfaces/more_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[4.691s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/more_interfaces/more_interfaces_s__rosidl_typesupport_c.so[0m
+[4.697s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/more_interfaces/more_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[4.722s] [ 97%] Built target more_interfaces_s__rosidl_typesupport_introspection_c
+[4.724s] [ 97%] Built target more_interfaces_s__rosidl_typesupport_c
+[4.729s] [ 97%] Built target more_interfaces_s__rosidl_typesupport_fastrtps_c
+[8.038s] [100%] [32m[1mLinking CXX executable publish_address_book[0m
+[8.225s] [100%] Built target publish_address_book
+[8.237s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces -- -j6 -l6
+[8.247s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces
+[8.255s] -- Install configuration: ""
+[8.255s] -- Execute custom install script
+[8.255s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/more_interfaces/publish_address_book
+[8.264s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/ament_index/resource_index/rosidl_interfaces/more_interfaces
+[8.273s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/msg/AddressBook.json
+[8.281s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/address_book.h
+[8.289s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__functions.h
+[8.298s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__struct.h
+[8.306s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__type_support.h
+[8.314s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_generator_c__visibility_control.h
+[8.323s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/environment/library_path.sh
+[8.331s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/environment/library_path.dsv
+[8.340s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__rosidl_typesupport_fastrtps_c.h
+[8.348s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[8.357s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__rosidl_typesupport_introspection_c.h
+[8.365s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[8.374s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/address_book.hpp
+[8.382s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__builder.hpp
+[8.390s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__struct.hpp
+[8.398s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__traits.hpp
+[8.406s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__type_support.hpp
+[8.414s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[8.423s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__rosidl_typesupport_fastrtps_cpp.hpp
+[8.431s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[8.440s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/address_book__rosidl_typesupport_introspection_cpp.hpp
+[8.448s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/environment/pythonpath.sh
+[8.457s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/environment/pythonpath.dsv
+[8.466s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[8.474s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[8.482s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[8.490s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[8.499s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/__init__.py
+[8.507s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_c.c
+[8.515s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[8.524s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[8.532s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_c.so
+[8.540s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[8.549s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_introspection_c.so
+[8.557s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/msg/__init__.py
+[8.565s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/msg/_address_book.py
+[8.573s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/msg/_address_book_s.c
+[8.582s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[8.582s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_introspection_c.so
+[8.582s] -- Up-to-date symlink: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_c.so
+[8.583s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/msg/AddressBook.idl
+[8.591s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/msg/AddressBook.msg
+[8.599s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/ament_index/resource_index/package_run_dependencies/more_interfaces
+[8.608s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/ament_index/resource_index/parent_prefix_path/more_interfaces
+[8.616s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/environment/ament_prefix_path.sh
+[8.625s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/environment/ament_prefix_path.dsv
+[8.633s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/environment/path.sh
+[8.641s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/environment/path.dsv
+[8.650s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/local_setup.bash
+[8.658s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/local_setup.sh
+[8.667s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/local_setup.zsh
+[8.675s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/local_setup.dsv
+[8.683s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/package.dsv
+[8.692s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/ament_index/resource_index/packages/more_interfaces
+[8.700s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/rosidl_cmake-extras.cmake
+[8.709s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.717s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[8.725s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[8.734s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[8.742s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.751s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[8.759s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfacesConfig.cmake
+[8.767s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfacesConfig-version.cmake
+[8.776s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/package.xml
+[8.784s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_generator_c.so
+[8.784s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_generator_c.so" to ""
+[8.785s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_fastrtps_c.so
+[8.785s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[8.785s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_introspection_c.so
+[8.785s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[8.785s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_c.so
+[8.786s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_c.so" to ""
+[8.786s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[8.786s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[8.786s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_introspection_cpp.so
+[8.787s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[8.787s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_cpp.so
+[8.787s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_cpp.so" to ""
+[8.829s] Listing '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces'...
+[8.829s] Compiling '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/__init__.py'...
+[8.829s] Listing '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/msg'...
+[8.830s] Compiling '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/msg/__init__.py'...
+[8.830s] Compiling '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/python3.12/site-packages/more_interfaces/msg/_address_book.py'...
+[8.835s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_generator_py.so
+[8.835s] -- Set non-toolchain portion of runtime path of "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/lib/libmore_interfaces__rosidl_generator_py.so" to ""
+[8.835s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_cExport.cmake
+[8.835s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_cExport-noconfig.cmake
+[8.836s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[8.836s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[8.836s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[8.836s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[8.836s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_cExport.cmake
+[8.836s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[8.836s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_cppExport.cmake
+[8.836s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[8.837s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[8.837s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[8.837s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[8.837s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_cppExport.cmake
+[8.837s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[8.837s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_pyExport.cmake
+[8.838s] -- Installing: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[8.840s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces

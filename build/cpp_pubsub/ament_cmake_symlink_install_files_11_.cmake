@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub/ament_cmake_index/share/ament_index/resource_index/packages/cpp_pubsub" "DESTINATION" "share/ament_index/resource_index/packages")

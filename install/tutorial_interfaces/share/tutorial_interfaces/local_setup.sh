@@ -1,0 +1,1 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/tutorial_interfaces/ament_cmake_environment_hooks/local_setup.sh

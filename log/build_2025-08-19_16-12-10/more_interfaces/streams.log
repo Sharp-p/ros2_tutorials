@@ -1,0 +1,22 @@
+[0.013s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces -- -j6 -l6
+[0.263s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.306s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.265s] Traceback (most recent call last):
+[2.265s]   File "/opt/ros/kilted/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py", line 21, in <module>
+[2.265s]     from ament_package.templates import get_environment_hook_template_path
+[2.265s] ModuleNotFoundError: No module named 'ament_package'
+[2.295s] [31mCMake Error at /opt/ros/kilted/share/ament_cmake_core/cmake/ament_cmake_package_templates-extras.cmake:41 (message):
+[2.295s]   execute_process(/usr/bin/python3
+[2.295s]   /opt/ros/kilted/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py
+[2.295s]   /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces/ament_cmake_package_templates/templates.cmake)
+[2.295s]   returned error code 1
+[2.295s] Call Stack (most recent call first):
+[2.295s]   /opt/ros/kilted/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+[2.295s]   /opt/ros/kilted/share/ament_cmake/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)
+[2.295s]   /opt/ros/kilted/share/ament_cmake/cmake/ament_cmakeConfig.cmake:41 (include)
+[2.295s]   CMakeLists.txt:10 (find_package)
+[2.296s] 
+[2.296s] [0m
+[2.296s] -- Configuring incomplete, errors occurred!
+[2.304s] gmake: *** [Makefile:856: cmake_check_build_system] Error 1
+[2.306s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces' returned '2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces -- -j6 -l6

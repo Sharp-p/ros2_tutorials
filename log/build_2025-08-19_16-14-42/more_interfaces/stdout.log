@@ -1,0 +1,25 @@
+[  2%] Built target more_interfaces__rosidl_generator_type_description
+[  2%] Built target ament_cmake_python_symlink_more_interfaces
+[  5%] Built target more_interfaces__cpp
+[ 18%] Built target more_interfaces__rosidl_generator_c
+[ 36%] Built target more_interfaces__rosidl_typesupport_cpp
+[ 36%] Built target more_interfaces__rosidl_typesupport_c
+[ 42%] Built target more_interfaces__rosidl_typesupport_fastrtps_c
+[ 55%] Built target more_interfaces__rosidl_typesupport_introspection_c
+[ 57%] Built target more_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 65%] Built target more_interfaces__rosidl_typesupport_introspection_cpp
+[ 73%] [32mBuilding CXX object CMakeFiles/subscriber_address_book.dir/src/subscriber_address_book.cpp.o[0m
+[ 73%] Built target publish_address_book
+[ 73%] Built target more_interfaces
+[ 76%] Built target more_interfaces__py
+[ 81%] Built target more_interfaces__rosidl_generator_py
+[ 92%] Built target more_interfaces_s__rosidl_typesupport_c
+[ 92%] Built target more_interfaces_s__rosidl_typesupport_fastrtps_c
+[ 97%] Built target more_interfaces_s__rosidl_typesupport_introspection_c
+running egg_info
+writing more_interfaces.egg-info/PKG-INFO
+writing dependency_links to more_interfaces.egg-info/dependency_links.txt
+writing top-level names to more_interfaces.egg-info/top_level.txt
+reading manifest file 'more_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'more_interfaces.egg-info/SOURCES.txt'
+[ 97%] Built target ament_cmake_python_build_more_interfaces_egg

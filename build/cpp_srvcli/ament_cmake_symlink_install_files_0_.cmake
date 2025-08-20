@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/cpp_srvcli" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

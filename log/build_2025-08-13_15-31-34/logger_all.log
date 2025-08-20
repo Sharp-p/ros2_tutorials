@@ -1,0 +1,371 @@
+[0.104s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.104s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7ab061f96450>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ab061f96120>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ab061f96120>>, mixin_verb=('build',))
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.140s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.164s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'ignore'
+[0.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'ignore_ament_install'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extensions ['colcon_pkg']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'colcon_pkg'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extensions ['colcon_meta']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'colcon_meta'
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extensions ['ros']
+[0.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/cpp_pubsub) by extension 'ros'
+[0.168s] DEBUG:colcon.colcon_core.package_identification:Package 'src/cpp_pubsub' with type 'ros.ament_cmake' and name 'cpp_pubsub'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['ignore', 'ignore_ament_install']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ignore'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ignore_ament_install'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['colcon_pkg']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'colcon_pkg'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['colcon_meta']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'colcon_meta'
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['ros']
+[0.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ros'
+[0.169s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_package' with type 'ros.ament_cmake' and name 'my_package'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['ignore', 'ignore_ament_install']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'ignore'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'ignore_ament_install'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['colcon_pkg']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'colcon_pkg'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['colcon_meta']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'colcon_meta'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['ros']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'ros'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['cmake', 'python']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'cmake'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'python'
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extensions ['python_setup_py']
+[0.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials) by extension 'python_setup_py'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extensions ['ignore', 'ignore_ament_install']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'ignore'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'ignore_ament_install'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extensions ['colcon_pkg']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'colcon_pkg'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extensions ['colcon_meta']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'colcon_meta'
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extensions ['ros']
+[0.170s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim) by extension 'ros'
+[0.171s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_tutorials/turtlesim' with type 'ros.ament_cmake' and name 'turtlesim'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extension 'ignore'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extension 'ignore_ament_install'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extensions ['colcon_pkg']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extension 'colcon_pkg'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extensions ['colcon_meta']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extension 'colcon_meta'
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extensions ['ros']
+[0.171s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_tutorials/turtlesim_msgs) by extension 'ros'
+[0.172s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_tutorials/turtlesim_msgs' with type 'ros.ament_cmake' and name 'turtlesim_msgs'
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.188s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.191s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 322 installed packages in /opt/ros/kilted
+[0.192s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.238s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'turtlesim' is in: /opt/ros/kilted
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding turtlesim
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_args' from command line to 'None'
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_target' from command line to 'None'
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.239s] Level 5:colcon.colcon_core.verb:set package 'cpp_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.239s] DEBUG:colcon.colcon_core.verb:Building package 'cpp_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub', 'merge_install': False, 'path': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub', 'symlink_install': True, 'test_result_base': None}
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_args' from command line to 'None'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_target' from command line to 'None'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_clean_cache' from command line to 'False'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_clean_first' from command line to 'False'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_force_configure' from command line to 'False'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'ament_cmake_args' from command line to 'None'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'catkin_cmake_args' from command line to 'None'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.240s] DEBUG:colcon.colcon_core.verb:Building package 'my_package' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package', 'merge_install': False, 'path': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/my_package', 'symlink_install': True, 'test_result_base': None}
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'cmake_args' from command line to 'None'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'cmake_target' from command line to 'None'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.240s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.240s] DEBUG:colcon.colcon_core.verb:Building package 'turtlesim_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs', 'merge_install': False, 'path': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/ros_tutorials/turtlesim_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_args' from command line to 'None'
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_target' from command line to 'None'
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_clean_first' from command line to 'False'
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'cmake_force_configure' from command line to 'False'
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'ament_cmake_args' from command line to 'None'
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.241s] Level 5:colcon.colcon_core.verb:set package 'turtlesim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.241s] DEBUG:colcon.colcon_core.verb:Building package 'turtlesim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim', 'merge_install': False, 'path': '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/ros_tutorials/turtlesim', 'symlink_install': True, 'test_result_base': None}
+[0.241s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.242s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.242s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/ros_tutorials/turtlesim_msgs' with build type 'ament_cmake'
+[0.242s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/ros_tutorials/turtlesim_msgs'
+[0.244s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.244s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.244s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.246s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub' with build type 'ament_cmake'
+[0.246s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_pubsub'
+[0.247s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.247s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.249s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/my_package' with build type 'ament_cmake'
+[0.249s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/my_package'
+[0.249s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.249s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.256s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs -- -j6 -l6
+[0.259s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub -- -j6 -l6
+[0.262s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package -- -j6 -l6
+[0.318s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package -- -j6 -l6
+[0.327s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package
+[0.353s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_package)
+[0.353s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/my_package
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package' for CMake module files
+[0.356s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package' for CMake config files
+[0.356s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_package', 'cmake_prefix_path')
+[0.357s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/hook/cmake_prefix_path.ps1'
+[0.366s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/hook/cmake_prefix_path.dsv'
+[0.366s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/hook/cmake_prefix_path.sh'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/lib'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/bin'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/lib/pkgconfig/my_package.pc'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/lib/python3.12/site-packages'
+[0.367s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/bin'
+[0.368s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.ps1'
+[0.368s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.dsv'
+[0.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.sh'
+[0.370s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.bash'
+[0.370s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.zsh'
+[0.371s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/colcon-core/packages/my_package)
+[0.372s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_package)
+[0.372s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package' for CMake module files
+[0.372s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package' for CMake config files
+[0.373s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_package', 'cmake_prefix_path')
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/hook/cmake_prefix_path.ps1'
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/hook/cmake_prefix_path.dsv'
+[0.373s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/hook/cmake_prefix_path.sh'
+[0.374s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/lib'
+[0.374s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/bin'
+[0.374s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/lib/pkgconfig/my_package.pc'
+[0.375s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/lib/python3.12/site-packages'
+[0.375s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/bin'
+[0.375s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.ps1'
+[0.375s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.dsv'
+[0.376s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.sh'
+[0.376s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.bash'
+[0.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/my_package/package.zsh'
+[0.378s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/my_package/share/colcon-core/packages/my_package)
+[0.681s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs -- -j6 -l6
+[0.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs
+[0.783s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlesim_msgs)
+[0.783s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs' for CMake module files
+[0.784s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs
+[0.784s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs' for CMake config files
+[0.785s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_msgs', 'cmake_prefix_path')
+[0.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/cmake_prefix_path.ps1'
+[0.785s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/cmake_prefix_path.dsv'
+[0.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/cmake_prefix_path.sh'
+[0.786s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib'
+[0.786s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_msgs', 'ld_library_path_lib')
+[0.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/ld_library_path_lib.ps1'
+[0.787s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/ld_library_path_lib.dsv'
+[0.787s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/ld_library_path_lib.sh'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/bin'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib/pkgconfig/turtlesim_msgs.pc'
+[0.788s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib/python3.12/site-packages'
+[0.788s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_msgs', 'pythonpath')
+[0.788s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/pythonpath.ps1'
+[0.788s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/pythonpath.dsv'
+[0.788s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/pythonpath.sh'
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/bin'
+[0.789s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.ps1'
+[0.790s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.dsv'
+[0.790s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.sh'
+[0.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.bash'
+[0.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.zsh'
+[0.791s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/colcon-core/packages/turtlesim_msgs)
+[0.792s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlesim_msgs)
+[0.792s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs' for CMake module files
+[0.792s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs' for CMake config files
+[0.793s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_msgs', 'cmake_prefix_path')
+[0.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/cmake_prefix_path.ps1'
+[0.793s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/cmake_prefix_path.dsv'
+[0.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/cmake_prefix_path.sh'
+[0.794s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib'
+[0.794s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_msgs', 'ld_library_path_lib')
+[0.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/ld_library_path_lib.ps1'
+[0.794s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/ld_library_path_lib.dsv'
+[0.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/ld_library_path_lib.sh'
+[0.795s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/bin'
+[0.795s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib/pkgconfig/turtlesim_msgs.pc'
+[0.795s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib/python3.12/site-packages'
+[0.796s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_msgs', 'pythonpath')
+[0.796s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/pythonpath.ps1'
+[0.796s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/pythonpath.dsv'
+[0.796s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/hook/pythonpath.sh'
+[0.797s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/bin'
+[0.797s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.ps1'
+[0.798s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.dsv'
+[0.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.sh'
+[0.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.bash'
+[0.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/turtlesim_msgs/package.zsh'
+[0.799s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/share/colcon-core/packages/turtlesim_msgs)
+[0.799s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/ros_tutorials/turtlesim' with build type 'ament_cmake'
+[0.800s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/ros_tutorials/turtlesim'
+[0.800s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.800s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.809s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim': AMENT_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim -- -j6 -l6
+[0.894s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim' returned '0': AMENT_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim -- -j6 -l6
+[0.895s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim': AMENT_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim
+[1.076s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlesim)
+[1.077s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim' for CMake module files
+[1.077s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim' returned '0': AMENT_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs:/opt/ros/kilted/opt/sdformat_vendor:/opt/ros/kilted/opt/gz_math_vendor:/opt/ros/kilted/opt/gz_utils_vendor:/opt/ros/kilted/opt/gz_tools_vendor:/opt/ros/kilted/opt/gz_cmake_vendor:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim
+[1.077s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim' for CMake config files
+[1.078s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim', 'cmake_prefix_path')
+[1.078s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.ps1'
+[1.078s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.dsv'
+[1.079s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.sh'
+[1.079s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib'
+[1.079s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/bin'
+[1.079s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib/pkgconfig/turtlesim.pc'
+[1.080s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib/python3.12/site-packages'
+[1.080s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/bin'
+[1.080s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.ps1'
+[1.080s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.dsv'
+[1.081s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.sh'
+[1.081s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.bash'
+[1.081s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.zsh'
+[1.081s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/colcon-core/packages/turtlesim)
+[1.082s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlesim)
+[1.082s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim' for CMake module files
+[1.083s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim' for CMake config files
+[1.083s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim', 'cmake_prefix_path')
+[1.083s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.ps1'
+[1.083s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.dsv'
+[1.084s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/hook/cmake_prefix_path.sh'
+[1.084s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib'
+[1.084s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/bin'
+[1.084s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib/pkgconfig/turtlesim.pc'
+[1.085s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/lib/python3.12/site-packages'
+[1.085s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/bin'
+[1.085s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.ps1'
+[1.085s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.dsv'
+[1.086s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.sh'
+[1.086s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.bash'
+[1.086s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/turtlesim/package.zsh'
+[1.087s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/turtlesim/share/colcon-core/packages/turtlesim)
+[7.954s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub -- -j6 -l6
+[7.955s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub
+[8.105s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cpp_pubsub)
+[8.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub
+[8.106s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub' for CMake module files
+[8.107s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub' for CMake config files
+[8.107s] Level 1:colcon.colcon_core.shell:create_environment_hook('cpp_pubsub', 'cmake_prefix_path')
+[8.107s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.ps1'
+[8.108s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.dsv'
+[8.108s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.sh'
+[8.108s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib'
+[8.108s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/bin'
+[8.108s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib/pkgconfig/cpp_pubsub.pc'
+[8.109s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib/python3.12/site-packages'
+[8.109s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/bin'
+[8.109s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.ps1'
+[8.109s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.dsv'
+[8.110s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.sh'
+[8.110s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.bash'
+[8.110s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.zsh'
+[8.111s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/colcon-core/packages/cpp_pubsub)
+[8.111s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(cpp_pubsub)
+[8.111s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub' for CMake module files
+[8.112s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub' for CMake config files
+[8.112s] Level 1:colcon.colcon_core.shell:create_environment_hook('cpp_pubsub', 'cmake_prefix_path')
+[8.112s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.ps1'
+[8.113s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.dsv'
+[8.113s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/hook/cmake_prefix_path.sh'
+[8.113s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib'
+[8.113s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/bin'
+[8.113s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib/pkgconfig/cpp_pubsub.pc'
+[8.114s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/lib/python3.12/site-packages'
+[8.114s] Level 1:colcon.colcon_core.environment:checking '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/bin'
+[8.114s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.ps1'
+[8.115s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.dsv'
+[8.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.sh'
+[8.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.bash'
+[8.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/cpp_pubsub/package.zsh'
+[8.117s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_pubsub/share/colcon-core/packages/cpp_pubsub)
+[8.117s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[8.117s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[8.117s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[8.117s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.122s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.122s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.122s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.143s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.144s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/local_setup.ps1'
+[8.144s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/_local_setup_util_ps1.py'
+[8.145s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/setup.ps1'
+[8.146s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/local_setup.sh'
+[8.147s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/_local_setup_util_sh.py'
+[8.147s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/setup.sh'
+[8.148s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/local_setup.bash'
+[8.148s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/setup.bash'
+[8.149s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/local_setup.zsh'
+[8.150s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/setup.zsh'

@@ -1,0 +1,67 @@
+[0.013s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli
+[0.275s] -- The C compiler identification is GNU 13.3.0
+[0.490s] -- The CXX compiler identification is GNU 13.3.0
+[0.514s] -- Detecting C compiler ABI info
+[0.616s] -- Detecting C compiler ABI info - done
+[0.627s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.628s] -- Detecting C compile features
+[0.629s] -- Detecting C compile features - done
+[0.640s] -- Detecting CXX compiler ABI info
+[0.752s] -- Detecting CXX compiler ABI info - done
+[0.763s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.764s] -- Detecting CXX compile features
+[0.764s] -- Detecting CXX compile features - done
+[0.775s] -- Found ament_cmake: 2.7.3 (/opt/ros/kilted/share/ament_cmake/cmake)
+[0.952s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.047s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.100s] -- Found rclcpp: 29.5.2 (/opt/ros/kilted/share/rclcpp/cmake)
+[1.162s] -- Found rosidl_generator_c: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_c/cmake)
+[1.180s] -- Found rosidl_generator_cpp: 4.9.5 (/opt/ros/kilted/share/rosidl_generator_cpp/cmake)
+[1.209s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.236s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.349s] -- Found rmw_implementation_cmake: 7.8.2 (/opt/ros/kilted/share/rmw_implementation_cmake/cmake)
+[1.356s] -- Found rmw_fastrtps_cpp: 9.3.2 (/opt/ros/kilted/share/rmw_fastrtps_cpp/cmake)
+[1.477s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.490s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.599s] -- Found example_interfaces: 0.13.0 (/opt/ros/kilted/share/example_interfaces/cmake)
+[1.680s] -- Found ament_lint_auto: 0.19.2 (/opt/ros/kilted/share/ament_lint_auto/cmake)
+[1.795s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.795s] -- Configured cppcheck include dirs: 
+[1.796s] -- Configured cppcheck exclude dirs and/or files: 
+[1.797s] -- Added test 'lint_cmake' to check CMake code style
+[1.798s] -- Added test 'uncrustify' to check C / C++ code style
+[1.799s] -- Configured uncrustify additional arguments: 
+[1.799s] -- Added test 'xmllint' to check XML markup files
+[1.802s] -- Configuring done (1.7s)
+[1.819s] -- Generating done (0.0s)
+[1.824s] -- Build files have been written to: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli
+[1.833s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli
+[1.834s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli -- -j6 -l6
+[1.883s] [ 25%] [32mBuilding CXX object CMakeFiles/client.dir/src/add_two_ints_client.cpp.o[0m
+[1.883s] [ 50%] [32mBuilding CXX object CMakeFiles/server.dir/src/add_two_ints_server.cpp.o[0m
+[5.576s] [ 75%] [32m[1mLinking CXX executable server[0m
+[5.736s] [100%] [32m[1mLinking CXX executable client[0m
+[5.783s] [100%] Built target server
+[5.881s] [100%] Built target client
+[5.891s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli -- -j6 -l6
+[5.900s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli
+[5.907s] -- Install configuration: ""
+[5.908s] -- Execute custom install script
+[5.908s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/lib/cpp_srvcli/server
+[5.916s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/lib/cpp_srvcli/client
+[5.924s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/ament_index/resource_index/package_run_dependencies/cpp_srvcli
+[5.933s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/ament_index/resource_index/parent_prefix_path/cpp_srvcli
+[5.941s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/environment/ament_prefix_path.sh
+[5.950s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/environment/ament_prefix_path.dsv
+[5.958s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/environment/path.sh
+[5.967s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/environment/path.dsv
+[5.975s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/local_setup.bash
+[5.984s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/local_setup.sh
+[5.992s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/local_setup.zsh
+[6.001s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/local_setup.dsv
+[6.009s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/package.dsv
+[6.017s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/ament_index/resource_index/packages/cpp_srvcli
+[6.026s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/cmake/cpp_srvcliConfig.cmake
+[6.034s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/cmake/cpp_srvcliConfig-version.cmake
+[6.042s] -- Symlinking: /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/install/cpp_srvcli/share/cpp_srvcli/package.xml
+[6.052s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli

@@ -1,0 +1,1 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/tutorial_interfaces/rosidl_typesupport_introspection_c/tutorial_interfaces/msg/detail/sphere__rosidl_typesupport_introspection_c.h

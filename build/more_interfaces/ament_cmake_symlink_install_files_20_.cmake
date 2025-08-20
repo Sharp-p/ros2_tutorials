@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/more_interfaces/rosidl_cmake/rosidl_cmake-extras.cmake" "DESTINATION" "share/more_interfaces/cmake")

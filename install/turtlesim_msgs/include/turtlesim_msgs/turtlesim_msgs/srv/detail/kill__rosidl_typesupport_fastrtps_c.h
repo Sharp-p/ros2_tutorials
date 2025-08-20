@@ -1,0 +1,1 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/turtlesim_msgs/rosidl_typesupport_fastrtps_c/turtlesim_msgs/srv/detail/kill__rosidl_typesupport_fastrtps_c.h

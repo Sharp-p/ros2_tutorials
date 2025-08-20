@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-90621296fcb5d7d8ef8e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "polygon_base",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "area_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-area_node-eb0db34eee3ed77fdb1d.json",
+					"name" : "area_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "polygon_base::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-polygon_base-6b887c9d64306b07a8d1.json",
+					"name" : "polygon_base",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "polygon_base_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-polygon_base_uninstall-02c8ccc4d66428a46953.json",
+					"name" : "polygon_base_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a4fb13da0972e9104e7d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base",
+		"source" : "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/polygon_base"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

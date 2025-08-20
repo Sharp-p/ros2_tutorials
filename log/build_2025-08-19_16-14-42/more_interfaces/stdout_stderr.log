@@ -1,0 +1,93 @@
+[  2%] Built target more_interfaces__rosidl_generator_type_description
+[  2%] Built target ament_cmake_python_symlink_more_interfaces
+[  5%] Built target more_interfaces__cpp
+[ 18%] Built target more_interfaces__rosidl_generator_c
+[ 36%] Built target more_interfaces__rosidl_typesupport_cpp
+[ 36%] Built target more_interfaces__rosidl_typesupport_c
+[ 42%] Built target more_interfaces__rosidl_typesupport_fastrtps_c
+[ 55%] Built target more_interfaces__rosidl_typesupport_introspection_c
+[ 57%] Built target more_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 65%] Built target more_interfaces__rosidl_typesupport_introspection_cpp
+[ 73%] [32mBuilding CXX object CMakeFiles/subscriber_address_book.dir/src/subscriber_address_book.cpp.o[0m
+[ 73%] Built target publish_address_book
+[ 73%] Built target more_interfaces
+[ 76%] Built target more_interfaces__py
+[ 81%] Built target more_interfaces__rosidl_generator_py
+[ 92%] Built target more_interfaces_s__rosidl_typesupport_c
+[ 92%] Built target more_interfaces_s__rosidl_typesupport_fastrtps_c
+[ 97%] Built target more_interfaces_s__rosidl_typesupport_introspection_c
+running egg_info
+writing more_interfaces.egg-info/PKG-INFO
+writing dependency_links to more_interfaces.egg-info/dependency_links.txt
+writing top-level names to more_interfaces.egg-info/top_level.txt
+reading manifest file 'more_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'more_interfaces.egg-info/SOURCES.txt'
+[ 97%] Built target ament_cmake_python_build_more_interfaces_egg
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:13:9:[m[K [01;31m[Kerror: [m[KISO C++ forbids declaration of ‘[01m[KAddressBookSubcriber[m[K’ with no type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   13 |         [01;31m[KAddressBookSubcriber[m[K() : Node("address_book_subscriber") {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:[m[K In member function ‘[01m[Kint AddressBookSubscriber::[01;32m[KAddressBookSubcriber[m[K()[m[K’:
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:13:34:[m[K [01;31m[Kerror: [m[Konly constructors take member initializers
+   13 |         AddressBookSubcriber() : [01;31m[KNode[m[K("address_book_subscriber") {
+      |                                  [01;31m[K^~~~[m[K
+In file included from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:7[m[K:
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:[m[K In lambda function:
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:17:57:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kmore_interfaces::msg::AddressBook_<std::allocator<void> >::_first_name_type[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   17 |                         RCLCPP_INFO(this->get_logger(), [01;35m[K"Received contact: \n%s\n%s"[m[K,
+      |                                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:17:79:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   17 |                         RCLCPP_INFO(this->get_logger(), "Received contact: \n[01;36m[K%s[m[K\n%s",
+      |                                                                              [01;36m[K~^[m[K
+      |                                                                               [01;36m[K|[m[K
+      |                                                                               [01;36m[Kchar*[m[K
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:17:57:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 6 has type ‘[01m[Kmore_interfaces::msg::AddressBook_<std::allocator<void> >::_last_name_type[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+   17 |                         RCLCPP_INFO(this->get_logger(), [01;35m[K"Received contact: \n%s\n%s"[m[K,
+      |                                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:17:83:[m[K [01;36m[Knote: [m[Kformat string is defined here
+   17 |                         RCLCPP_INFO(this->get_logger(), "Received contact: \n%s\n[01;36m[K%s[m[K",
+      |                                                                                  [01;36m[K~^[m[K
+      |                                                                                   [01;36m[K|[m[K
+      |                                                                                   [01;36m[Kchar*[m[K
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:[m[K In member function ‘[01m[Kint AddressBookSubscriber::[01;32m[KAddressBookSubcriber[m[K()[m[K’:
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:24:9:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+   24 |         [01;35m[K}[m[K
+      |         [01;35m[K^[m[K
+In file included from [01m[K/usr/include/c++/13/bits/stl_tempbuf.h:61[m[K,
+                 from [01m[K/usr/include/c++/13/memory:66[m[K,
+                 from [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:5[m[K:
+/usr/include/c++/13/bits/stl_construct.h: In instantiation of ‘[01m[Kvoid std::[01;32m[K_Construct[m[K(_Tp*, _Args&& ...) [35m[K[with _Tp = AddressBookSubscriber; _Args = {}][m[K[m[K’:
+[01m[K/usr/include/c++/13/bits/alloc_traits.h:661:19:[m[K   required from ‘[01m[Kstatic void std::allocator_traits<std::allocator<void> >::[01;32m[Kconstruct[m[K(allocator_type&, _Up*, _Args&& ...) [35m[K[with _Up = AddressBookSubscriber; _Args = {}; allocator_type = std::allocator<void>][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr_base.h:604:39:[m[K   required from ‘[01m[Kstd::_Sp_counted_ptr_inplace<_Tp, _Alloc, _Lp>::[01;32m[K_Sp_counted_ptr_inplace[m[K(_Alloc, _Args&& ...) [35m[K[with _Args = {}; _Tp = AddressBookSubscriber; _Alloc = std::allocator<void>; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr_base.h:971:16:[m[K   required from ‘[01m[Kstd::__shared_count<_Lp>::[01;32m[K__shared_count[m[K(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) [35m[K[with _Tp = AddressBookSubscriber; _Alloc = std::allocator<void>; _Args = {}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr_base.h:1712:14:[m[K   required from ‘[01m[Kstd::__shared_ptr<_Tp, _Lp>::[01;32m[K__shared_ptr[m[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [35m[K[with _Alloc = std::allocator<void>; _Args = {}; _Tp = AddressBookSubscriber; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr.h:464:59:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp>::[01;32m[Kshared_ptr[m[K(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [35m[K[with _Alloc = std::allocator<void>; _Args = {}; _Tp = AddressBookSubscriber][m[K[m[K’
+[01m[K/usr/include/c++/13/bits/shared_ptr.h:1009:14:[m[K   required from ‘[01m[Kstd::shared_ptr<typename std::enable_if<(! std::is_array< <template-parameter-1-1> >::value), _Tp>::type> std::[01;32m[Kmake_shared[m[K(_Args&& ...) [35m[K[with _Tp = AddressBookSubscriber; _Args = {}; typename enable_if<(! is_array< <template-parameter-1-1> >::value), _Tp>::type = AddressBookSubscriber][m[K[m[K’
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:32:57:[m[K   required from here
+[01m[K/usr/include/c++/13/bits/stl_construct.h:119:7:[m[K [01;31m[Kerror: [m[Kuse of deleted function ‘[01m[KAddressBookSubscriber::[01;32m[KAddressBookSubscriber[m[K()[m[K’
+  119 |       [01;31m[K::new((void*)__p) _Tp(std::forward<_Args>(__args)...)[m[K;
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:10:7:[m[K [01;36m[Knote: [m[K‘[01m[KAddressBookSubscriber::[01;32m[KAddressBookSubscriber[m[K()[m[K’ is implicitly deleted because the default definition would be ill-formed:
+   10 | class [01;36m[KAddressBookSubscriber[m[K : public rclcpp::Node {
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/more_interfaces/src/subscriber_address_book.cpp:10:7:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::Node()[m[K’
+In file included from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K:
+[01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:1616:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::[01;32m[KNode[m[K(const rclcpp::Node&, const std::string&)[m[K’
+ 1616 |   [01;36m[KNode[m[K(
+      |   [01;36m[K^~~~[m[K
+[01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:1616:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+[01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:104:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::[01;32m[KNode[m[K(const std::string&, const std::string&, const rclcpp::NodeOptions&)[m[K’
+  104 |   explicit [01;36m[KNode[m[K(
+      |            [01;36m[K^~~~[m[K
+[01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:104:12:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 0 provided
+[01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:92:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Node::[01;32m[KNode[m[K(const std::string&, const rclcpp::NodeOptions&)[m[K’
+   92 |   explicit [01;36m[KNode[m[K(
+      |            [01;36m[K^~~~[m[K
+[01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:92:12:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+gmake[2]: *** [CMakeFiles/subscriber_address_book.dir/build.make:76: CMakeFiles/subscriber_address_book.dir/src/subscriber_address_book.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:215: CMakeFiles/subscriber_address_book.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

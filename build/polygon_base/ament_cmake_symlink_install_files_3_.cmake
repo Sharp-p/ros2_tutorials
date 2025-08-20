@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/polygon_base" FILES "/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/polygon_base/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/polygon_base" "DESTINATION" "share/ament_index/resource_index/parent_prefix_path")

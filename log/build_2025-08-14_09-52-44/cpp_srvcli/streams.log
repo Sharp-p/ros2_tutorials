@@ -1,0 +1,127 @@
+[0.012s] Invoking command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli -- -j6 -l6
+[0.072s] [ 75%] Built target client
+[0.073s] [ 50%] [32mBuilding CXX object CMakeFiles/server.dir/src/add_two_ints_server.cpp.o[0m
+[2.140s] In file included from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[2.141s]                  from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[2.141s]                  from [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:9[m[K:
+[2.141s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K handle_service[m[K(std::shared_ptr<rmw_request_id_s>, std::shared_ptr<tutorial_interfaces::srv::AddThreeInts_Request_<std::allocator<void> > >, std::shared_ptr<tutorial_interfaces::srv::AddThreeInts_Response_<std::allocator<void> > >)[m[K’:
+[2.141s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:21:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.141s]    21 |         [01;31m[Kg_node->get_logger("rclcpp")[m[K,
+[2.141s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.141s] In file included from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[2.142s]                  from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[2.142s]                  from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K:
+[2.142s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.142s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.142s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.142s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.142s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:21:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.142s]    21 |         [01;31m[Kg_node->get_logger("rclcpp")[m[K,
+[2.142s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.142s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.142s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.142s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.142s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.142s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:20:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.143s]    20 |     [01;31m[KRCLCPP_INFO[m[K(
+[2.143s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.143s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:20:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.143s]    20 |     [01;31m[KRCLCPP_INFO[m[K(
+[2.143s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.143s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:20:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.143s]    20 |     [01;31m[KRCLCPP_INFO[m[K(
+[2.143s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.143s] In file included from [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[2.143s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:21:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.143s]    21 |         [01;31m[Kg_node->get_logger("rclcpp")[m[K,
+[2.143s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.143s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.143s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.143s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.143s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.144s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:21:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.144s]    21 |         [01;31m[Kg_node->get_logger("rclcpp")[m[K,
+[2.144s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.144s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.144s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.144s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.144s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.144s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:26:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.144s]    26 |         [01;31m[Kg_node->get_logger("rclcpp")[m[K, "sending back response: %" PRId64,
+[2.144s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.144s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.144s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.144s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.144s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.144s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:26:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.145s]    26 |         [01;31m[Kg_node->get_logger("rclcpp")[m[K, "sending back response: %" PRId64,
+[2.145s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.145s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.145s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.145s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.145s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.145s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:25:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.145s]    25 |     [01;31m[KRCLCPP_INFO[m[K(
+[2.145s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.145s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:25:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.145s]    25 |     [01;31m[KRCLCPP_INFO[m[K(
+[2.145s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.145s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:25:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.145s]    25 |     [01;31m[KRCLCPP_INFO[m[K(
+[2.145s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.146s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:26:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.146s]    26 |         [01;31m[Kg_node->get_logger("rclcpp")[m[K, "sending back response: %" PRId64,
+[2.146s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.146s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.146s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.146s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.146s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.146s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:26:27:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.146s]    26 |         [01;31m[Kg_node->get_logger("rclcpp")[m[K, "sending back response: %" PRId64,
+[2.146s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.146s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.146s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.146s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.146s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.151s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[2.151s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:36:35:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.151s]    36 |     RCLCPP_INFO([01;31m[Kg_node->get_logger("rclcpp")[m[K, "Ready to add three ints.");
+[2.151s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.151s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.151s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.151s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.151s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.151s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:36:35:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.151s]    36 |     RCLCPP_INFO([01;31m[Kg_node->get_logger("rclcpp")[m[K, "Ready to add three ints.");
+[2.152s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.152s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.152s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.152s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.152s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.152s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:36:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.152s]    36 |     [01;31m[KRCLCPP_INFO[m[K(g_node->get_logger("rclcpp"), "Ready to add three ints.");
+[2.152s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.152s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:36:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.152s]    36 |     [01;31m[KRCLCPP_INFO[m[K(g_node->get_logger("rclcpp"), "Ready to add three ints.");
+[2.152s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.152s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:36:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.152s]    36 |     [01;31m[KRCLCPP_INFO[m[K(g_node->get_logger("rclcpp"), "Ready to add three ints.");
+[2.152s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.152s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:36:35:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.153s]    36 |     RCLCPP_INFO([01;31m[Kg_node->get_logger("rclcpp")[m[K, "Ready to add three ints.");
+[2.153s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.153s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.153s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.153s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.153s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.153s] [01m[K/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/src/cpp_srvcli/src/add_two_ints_server.cpp:36:35:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::get_logger(const char [7])[m[K’
+[2.153s]    36 |     RCLCPP_INFO([01;31m[Kg_node->get_logger("rclcpp")[m[K, "Ready to add three ints.");
+[2.153s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[2.153s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Logger rclcpp::Node::[01;32m[Kget_logger[m[K() const[m[K’
+[2.153s]   145 |   [01;36m[Kget_logger[m[K() const;
+[2.153s]       |   [01;36m[K^~~~~~~~~~[m[K
+[2.153s] [01m[K/opt/ros/kilted/include/rclcpp/rclcpp/node.hpp:145:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[2.926s] gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/add_two_ints_server.cpp.o] Error 1
+[2.927s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+[2.927s] gmake: *** [Makefile:146: all] Error 2
+[2.929s] Invoked command in '/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/kilted DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_srvcli -- -j6 -l6

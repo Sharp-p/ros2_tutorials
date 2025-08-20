@@ -1,0 +1,1 @@
+/home/sharpeii/Documents/Universita/rosGuide/ros2_tutorials/build/cpp_pubsub/ament_cmake_core/cpp_pubsubConfig-version.cmake
